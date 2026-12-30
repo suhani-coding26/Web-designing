@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 18 - Mini Project</title>
+    <style>
+        body {
+            font-family: serif;
+            margin: 0;
+            padding: 0;
+        }
+        header, footer {
+            background-color: #002b80;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        main {
+            padding: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        div {
+            margin-bottom: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 5px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ABC College Admission 2026</h1>
+    </header>
+
+    <main>
+        <h2>Courses and Fees</h2>
+        <table>
+            <caption>Available Courses</caption>
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Seats</th>
+                    <th>Fees</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>120</td>
+                    <td>₹90,000</td>
+                </tr>
+                <tr>
+                    <td>BCA</td>
+                    <td>60</td>
+                    <td>₹45,000</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <form>
+            <fieldset>
+                <legend>Application Form</legend>
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div>
+                    <label for="course">Course:</label>
+                    <select id="course">
+                        <option>B.Tech CSE</option>
+                        <option>BCA</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="statement">Statement:</label>
+                    <textarea id="statement" rows="3"></textarea>
+                </div>
+                <button type="submit">Apply</button>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>
