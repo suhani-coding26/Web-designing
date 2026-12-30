@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 16</title>
+    <style>
+        body {
+            font-family: serif;
+            margin: 20px;
+        }
+        form {
+            width: 400px;
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+        div {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <form>
+        <div>
+            <label for="course">Course: </label>
+            <select id="course" name="course">
+                <option value="ece">ECE</option>
+                <option value="cse">CSE</option>
+                <option value="it">IT</option>
+            </select>
+        </div>
+        <div>
+            <label for="feedback">Feedback:</label><br>
+            <textarea id="feedback" name="feedback" rows="4" cols="30" placeholder="Write here..."></textarea>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            <button type="button">Click Me</button>
+        </div>
+    </form>
+
+</body>
+</html>
