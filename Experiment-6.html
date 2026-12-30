@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Suhani Saini (2026B01010997)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 25px;
+        }
+        .page-frame {
+            width: 780px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 2px solid #444;
+            padding-bottom: 20px;
+        }
+        .header {
+            background-color: #222;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px 16px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .product-card {
+            width: 310px;
+            margin: 26px auto 16px;
+            padding: 14px;
+            border: 1px solid #ddd;
+            background-color: #fafafa;
+            box-sizing: border-box;
+        }
+        .image-box {
+            width: 100%;
+            height: 155px;
+            background-color: #efefef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+        .title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #111;
+            margin: 0 0 6px;
+        }
+        .desc {
+            font-size: 12px;
+            color: #555;
+            margin: 0 0 10px;
+            line-height: 1.4;
+        }
+        .price-row {
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+        .price {
+            font-weight: bold;
+            color: #111;
+        }
+        .mrp {
+            color: #777;
+            text-decoration: line-through;
+            margin-left: 6px;
+            font-size: 12px;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            height: 36px;
+            background-color: #0b63ce;
+            color: #fff;
+            border: none;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #084da3;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #555;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-frame">
+        <div class="header">ShopEasy</div>
+
+        <div class="product-card">
+            <div class="image-box">
+                <svg width="110" height="120" viewBox="0 0 120 120" aria-label="Classic Cotton T-Shirt">
+                    <path d="M35 20 L48 14 Q60 22 72 14 L85 20 L108 42 L94 60 L82 48 L82 106 L38 106 L38 48 L26 60 L12 42 Z" fill="#1e8e3e"/>
+                </svg>
+            </div>
+
+            <h3 class="title">Classic Cotton T-Shirt</h3>
+            <p class="desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+
+            <div class="price-row">
+                <span class="price">&#8377;799</span>
+                <span class="mrp">&#8377;1,199</span>
+            </div>
+
+            <button type="button" class="btn" onclick="alert('Added Classic Cotton T-Shirt to cart!')">Add to Cart</button>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 ShopEasy | Designed by Suhani Saini (Adm. No: 2026B01010997)
+        </div>
+    </div>
+
+</body>
+</html>
