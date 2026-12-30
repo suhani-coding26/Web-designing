@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu - Suhani Saini (2026B01010997)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 25px;
+        }
+        .page-box {
+            width: 780px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 2px solid #444;
+            padding: 15px;
+        }
+        /* block: full-width header */
+        .header-block {
+            display: block;
+            width: 100%;
+            background-color: #d9d9d9;
+            text-align: center;
+            padding: 10px 0;
+            margin-bottom: 14px;
+            font-weight: bold;
+            color: #b30000;
+        }
+        /* inline-block: horizontal primary menu */
+        .menu-inline-block {
+            margin-bottom: 10px;
+        }
+        .menu-inline-block a {
+            display: inline-block;
+            background-color: #9ec5e8;
+            color: #111;
+            text-decoration: none;
+            padding: 6px 10px;
+            margin-right: 6px;
+            border: 1px solid #5b8bb8;
+            font-size: 13px;
+        }
+        /* float: secondary links side by side */
+        .menu-float a {
+            float: left;
+            background-color: #9be39b;
+            color: #111;
+            text-decoration: none;
+            padding: 6px 10px;
+            margin-right: 6px;
+            border: 1px solid #5ea35e;
+            font-size: 13px;
+        }
+        /* clear: stop float overlap before content */
+        .clear-fix {
+            clear: both;
+        }
+        /* inline: text/badge inside a line */
+        .note-inline span {
+            display: inline;
+            color: #333;
+            font-size: 13px;
+        }
+        .content-area {
+            margin-top: 14px;
+            padding: 12px;
+            background-color: #fafafa;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #555;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-box">
+        <div class="header-block">My Website Navigation</div>
+
+        <div class="menu-inline-block">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="menu-float">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#profile">Profile</a>
+            <a href="#messages">Messages</a>
+            <a href="#logout">Logout</a>
+        </div>
+
+        <div class="clear-fix"></div>
+
+        <div class="content-area">
+            <p class="note-inline">
+                <span>Layout mode:</span>
+                <span>Header uses <strong>block</strong>, top bar uses <strong>inline-block</strong>, second bar uses <strong>float</strong>, and spacing uses <strong>clear</strong>.</span>
+            </p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Navigation Demo | Created by Suhani Saini (Adm. No: 2026B01010997)
+        </div>
+    </div>
+
+</body>
+</html>
