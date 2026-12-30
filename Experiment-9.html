@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Grid - Suhani Saini (2026B01010997)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 25px;
+        }
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 2px solid #444;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+        .card {
+            border: 1px solid #d0d7de;
+            background-color: #fafafa;
+            padding: 14px;
+            text-align: center;
+            border-radius: 6px;
+        }
+        .thumb {
+            height: 60px;
+            background-color: #e9eff5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #1f4e79;
+            margin-bottom: 10px;
+            border-radius: 4px;
+        }
+        .card h3 {
+            margin: 6px 0;
+            font-size: 15px;
+        }
+        .card p {
+            margin: 0 0 10px;
+            font-size: 12px;
+            color: #555;
+        }
+        .price {
+            font-weight: bold;
+            font-size: 14px;
+            color: #111;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #555;
+            margin-top: 22px;
+        }
+
+        /* Tablet breakpoint */
+        @media (max-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile breakpoint */
+        @media (max-width: 600px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Responsive Product Grid</h2>
+
+        <div class="product-grid">
+            <div class="card">
+                <div class="thumb">P1</div>
+                <h3>Product 1</h3>
+                <p>Lightweight everyday accessory.</p>
+                <div class="price">&#8377;499</div>
+            </div>
+
+            <div class="card">
+                <div class="thumb">P2</div>
+                <h3>Product 2</h3>
+                <p>Compact desk organizer.</p>
+                <div class="price">&#8377;799</div>
+            </div>
+
+            <div class="card">
+                <div class="thumb">P3</div>
+                <h3>Product 3</h3>
+                <p>Durable travel pouch.</p>
+                <div class="price">&#8377;649</div>
+            </div>
+
+            <div class="card">
+                <div class="thumb">P4</div>
+                <h3>Product 4</h3>
+                <p>Minimalist study lamp.</p>
+                <div class="price">&#8377;1,199</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Responsive Grid Demo | Created by Suhani Saini (Adm. No: 2026B01010997)
+        </div>
+    </div>
+
+</body>
+</html>
