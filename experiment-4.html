@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form - Suhani Saini (2026B01010997)</title>
+    <style>
+        .booking-box {
+            width: 340px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid #333;
+            font-family: Arial, sans-serif;
+        }
+        .booking-box h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+        .row {
+            margin-bottom: 10px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            vertical-align: top;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 170px;
+            padding: 3px;
+        }
+        .actions {
+            text-align: center;
+            margin-top: 14px;
+        }
+        .footer-credit {
+            text-align: center;
+            font-size: 12px;
+            color: #555;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="booking-box">
+        <h2>Hotel Room Booking Form</h2>
+
+        <form action="#" method="post">
+            <div class="row">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <div class="row">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="row">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="row">
+                <label for="checkin">Check-in Date:</label>
+                <input type="date" id="checkin" name="checkin" required>
+            </div>
+
+            <div class="row">
+                <label for="checkout">Check-out Date:</label>
+                <input type="date" id="checkout" name="checkout" required>
+            </div>
+
+            <div class="row">
+                <label for="room-type">Room Type:</label>
+                <select id="room-type" name="room-type">
+                    <option value="single">Single Room</option>
+                    <option value="double">Double Room</option>
+                    <option value="deluxe">Deluxe Room</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests" min="1" value="1">
+            </div>
+
+            <div class="row">
+                <label for="requests">Special Requests:</label>
+                <textarea id="requests" name="requests" rows="4"></textarea>
+            </div>
+
+            <div class="actions">
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset Form</button>
+            </div>
+        </form>
+
+        <hr>
+        <p class="footer-credit">&copy; 2026 | Designed by Suhani Saini (Adm. No: 2026B01010997)</p>
+    </div>
+
+</body>
+</html>
